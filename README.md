@@ -3,7 +3,7 @@
 Paid remote work checking and training AI models, sorted by profession. Every role shows the pay its posting
 states. Updated every 3 days from [Red Pen Jobs](https://redpenjobs.com/), which re-reads each platform daily.
 
-**1,110 open roles · 24 professions · 7 platforms · updated 2026-12-22**
+**1,093 open roles · 24 professions · 7 platforms · updated 2026-12-25**
 
 ## Contents
 
@@ -29,7 +29,7 @@ checks medical answers, a lawyer checks legal ones, a developer checks code. Typ
 - **Red-teaming.** Try to make a model give a wrong or unsafe answer, and record how.
 - **Paid interviews and studies.** A single session about how you do your job.
 
-Most of it is remote contract work. Today's hourly roles pay $2–470 an hour. Another 29 pay a fixed fee per session or task.
+Most of it is remote contract work. Today's hourly roles pay $2–470 an hour. Another 27 pay a fixed fee per session or task.
 
 ## Getting started
 
@@ -57,12 +57,12 @@ Every platform we list roles from. Pay covers hourly roles only, from today's po
 
 | Platform | How it works | Open roles | Hourly pay listed | More |
 |---|---|---:|---|---|
-| micro1 | Anyone can apply; a 20 to 40 minute AI interview; remote contractor work. | 317 | $6–400 | [Overview](https://redpenjobs.com/platforms/micro1/) |
-| Mercor | Remote contract work, mostly hourly; a resume, assessments and an AI interview of about 20 minutes. | 213 | $11–470 | [Overview](https://redpenjobs.com/platforms/mercor/) |
-| Terac | Paid expert sessions and projects (mostly interviews and surveys) with a short AI screener and ID verification. | 45 | $2–250 | [Overview](https://redpenjobs.com/platforms/terac/) |
+| micro1 | Anyone can apply; a 20 to 40 minute AI interview; remote contractor work. | 285 | $6–300 | [Overview](https://redpenjobs.com/platforms/micro1/) |
+| Mercor | Remote contract work, mostly hourly; a resume, assessments and an AI interview of about 20 minutes. | 231 | $11–470 | [Overview](https://redpenjobs.com/platforms/mercor/) |
+| Terac | Paid expert sessions and projects (mostly interviews and surveys) with a short AI screener and ID verification. | 40 | $2–250 | [Overview](https://redpenjobs.com/platforms/terac/) |
 | Turing | Remote contract AI-training work; an application, proctored tests on some roles, then interviews; pay stated per role, not by Turing as a platform-wide rate. | 15 | $15–30 | [Overview](https://redpenjobs.com/platforms/turing/) |
 | SME Careers | Remote hourly AI training work for subject matter experts; a CV, a 15-minute AI video interview and a review by SME's team to qualify. | 199 | up to $150 | [Overview](https://redpenjobs.com/platforms/smecareers/) |
-| Ethos | An expert network: one profile reviewed by Ethos, sometimes a short AI voice screen, then matched to paid AI-training projects for experienced professionals. | 355 | $70–150 | [Overview](https://redpenjobs.com/platforms/ethos/) |
+| Ethos | An expert network: one profile reviewed by Ethos, sometimes a short AI voice screen, then matched to paid AI-training projects for experienced professionals. | 354 | $70–150 | [Overview](https://redpenjobs.com/platforms/ethos/) |
 | Sovrano AI | A Barcelona-based platform where experts evaluate and train AI models: assessments and an AI interview, then hourly or per-task contract work. | 37 | $40–125 | [Overview](https://redpenjobs.com/platforms/sovrano/) |
 
 ## Platform guides
@@ -121,28 +121,28 @@ Every platform we list roles from. Pay covers hourly roles only, from today's po
 
 - [Bilingual speakers](https://redpenjobs.com/jobs/bilingual-speakers/): 173 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-bilingual-speakers/)
 - [Software engineers](https://redpenjobs.com/jobs/software-engineers/): 91 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-software-engineers/)
-- [Engineers](https://redpenjobs.com/jobs/engineers/): 81 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-engineers/)
-- [Doctors and clinicians](https://redpenjobs.com/jobs/doctors-and-clinicians/): 81 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-nurses/)
-- [Lawyers](https://redpenjobs.com/jobs/lawyers/): 62 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-lawyers/)
-- [Business and operations specialists](https://redpenjobs.com/jobs/business-and-operations/): 60 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-business-and-operations/)
-- [Accountants and finance experts](https://redpenjobs.com/jobs/accountants/): 51 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-accountants/)
+- [Engineers](https://redpenjobs.com/jobs/engineers/): 83 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-engineers/)
+- [Doctors and clinicians](https://redpenjobs.com/jobs/doctors-and-clinicians/): 74 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-nurses/)
+- [Lawyers](https://redpenjobs.com/jobs/lawyers/): 57 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-lawyers/)
+- [Business and operations specialists](https://redpenjobs.com/jobs/business-and-operations/): 56 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-business-and-operations/)
+- [Accountants and finance experts](https://redpenjobs.com/jobs/accountants/): 50 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-accountants/)
 - [Life scientists](https://redpenjobs.com/jobs/life-scientists/): 48 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-life-scientists/)
-- [Researchers and academics](https://redpenjobs.com/jobs/researchers-and-academics/): 45 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-researchers-and-academics/)
+- [Researchers and academics](https://redpenjobs.com/jobs/researchers-and-academics/): 44 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-researchers-and-academics/)
 - [Video recorders](https://redpenjobs.com/jobs/video-recorders/): 24 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-video-recorders/)
-- [CAD and manufacturing specialists](https://redpenjobs.com/jobs/cad-specialists/): 23 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-cad-specialists/)
-- [Generalists](https://redpenjobs.com/jobs/generalists/): 19 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-generalists/)
+- [CAD and manufacturing specialists](https://redpenjobs.com/jobs/cad-specialists/): 24 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-cad-specialists/)
+- [Physicists](https://redpenjobs.com/jobs/physicists/): 20 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-physicists/)
 - [Machine learning engineers](https://redpenjobs.com/jobs/machine-learning-engineers/): 19 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-machine-learning-engineers/)
-- [Physicists](https://redpenjobs.com/jobs/physicists/): 18 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-physicists/)
-- [Mathematicians and statisticians](https://redpenjobs.com/jobs/mathematicians-and-statisticians/): 18 open roles
-- [Marketing professionals](https://redpenjobs.com/jobs/marketing/): 18 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-marketing/)
-- [Designers](https://redpenjobs.com/jobs/designers/): 15 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-designers/)
-- [Medical coders and auditors](https://redpenjobs.com/jobs/medical-coders-and-auditors/): 14 open roles
+- [Generalists](https://redpenjobs.com/jobs/generalists/): 18 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-generalists/)
+- [Mathematicians and statisticians](https://redpenjobs.com/jobs/mathematicians-and-statisticians/): 17 open roles
+- [Marketing professionals](https://redpenjobs.com/jobs/marketing/): 17 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-marketing/)
+- [Designers](https://redpenjobs.com/jobs/designers/): 16 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-designers/)
+- [Medical coders and auditors](https://redpenjobs.com/jobs/medical-coders-and-auditors/): 13 open roles
 - [Data analysts](https://redpenjobs.com/jobs/data-analysts/): 11 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-data-analysts/)
-- [Video editors and animators](https://redpenjobs.com/jobs/video-editors-and-animators/): 9 open roles
 - [Writers and editors](https://redpenjobs.com/jobs/writers-and-editors/): 8 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-writers-and-editors/)
 - [Sales and CRM specialists](https://redpenjobs.com/jobs/sales-and-crm/): 8 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-sales-and-crm/)
-- [IT support specialists](https://redpenjobs.com/jobs/it-support-specialists/): 7 open roles
+- [Video editors and animators](https://redpenjobs.com/jobs/video-editors-and-animators/): 8 open roles
 - [Voice and audio recorders](https://redpenjobs.com/jobs/voice-and-audio-recorders/): 6 open roles · [guide](https://redpenjobs.com/learn/professions/ai-training-work-for-voice-and-audio-recorders/)
+- [IT support specialists](https://redpenjobs.com/jobs/it-support-specialists/): 6 open roles
 
 ## Highest-paying roles this week
 
@@ -151,7 +151,6 @@ Hourly roles only. A fee per session or task can't be compared with an hourly ra
 | Role | Pay, as the posting states it | Platform | Open to |
 |---|---|---|---|
 | [Oncologist (Attending)](https://redpenjobs.com/job/oncologist-attending-nibops/) | $400–470 an hour | Mercor | United States |
-| [Distinguished Researcher, Research Program](https://redpenjobs.com/job/distinguished-researcher-research-program-e907/) | $200–400 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
 | [Oncology Fellow](https://redpenjobs.com/job/oncology-fellow-zot7za/) | $250–300 an hour | Mercor | United States |
 | [Sales Specialist](https://redpenjobs.com/job/sales-specialist-e367/) | $100–300 an hour | micro1 | United States, Canada |
 | [Go-to-Market Specialist (GTM)](https://redpenjobs.com/job/go-to-market-specialist-gtm-47cd/) | $100–300 an hour | micro1 | United States, Canada |
@@ -165,21 +164,22 @@ Hourly roles only. A fee per session or task can't be compared with an hourly ra
 | [Machine Learning Engineer Talent Network](https://redpenjobs.com/job/machine-learning-engineer-talent-network-5ebarf/) | $70–250 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
 | [Cybersecurity Research Expert – Offensive Security & Vulnerability Research](https://redpenjobs.com/job/cybersecurity-research-expert-offensive-security-vulnerability-r-bjyrdm/) | $200–250 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
 | [Rust Architect / Backend Developer](https://redpenjobs.com/job/rust-architect-backend-developer-6f83/) | $100–250 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
+| [Federal Civil Litigation Attorney](https://redpenjobs.com/job/federal-civil-litigation-attorney-0e96/) | $150–250 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
 
 ## New this week
 
 | Role | Pay, as the posting states it | Platform | Open to |
 |---|---|---|---|
-| [Executive Presentation Strategy Expert (Business & Technical)](https://redpenjobs.com/job/executive-presentation-strategy-expert-business-technical-9090/) | $110–300 an hour | micro1 | United States, Canada |
-| [Research Physicist (Theoretical, Computational or Mathematical)](https://redpenjobs.com/job/research-physicist-theoretical-computational-or-mathematical-aq9369/) | $300 an hour | AfterQuery | US, UK, Canada, Australia, NZ & Western Europe |
-| [Senior Designers & Art Directors: Help Detect AI-Generated Design](https://redpenjobs.com/job/senior-designers-art-directors-help-detect-ai-generated-design-vtqqqn/) | $250 an hour | Terac | US, UK, Canada, Australia, NZ & Western Europe |
-| [Medical Doctor / Physician (Mexico Only)](https://redpenjobs.com/job/medical-doctor-physician-mexico-only-a8c0/) | $140 an hour | micro1 | Mexico |
-| [CUDA Engineering Expert](https://redpenjobs.com/job/cuda-engineering-expert-76b0/) | $60–120 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
-| [Frontend Engineer](https://redpenjobs.com/job/frontend-engineer-e907/) | $65–120 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
-| [Full Stack Developer](https://redpenjobs.com/job/full-stack-developer-2be2/) | $65–120 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
-| [Software Developer](https://redpenjobs.com/job/software-developer-52aa/) | $65–120 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
-| [Backend Engineer](https://redpenjobs.com/job/backend-engineer-ef9a/) | $65–120 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
-| [Competitive Data Scientist (Kaggle)](https://redpenjobs.com/job/competitive-data-scientist-kaggle-ef80/) | $60–120 an hour | micro1 | US, UK, Canada, Australia, NZ & Western Europe |
+| [Hematology/Oncology Physician](https://redpenjobs.com/job/hematology-oncology-physician-172b/) | $120–150 an hour | micro1 | United States |
+| [Funds Attorney](https://redpenjobs.com/job/funds-attorney-7a51/) | $90–150 an hour | micro1 | United States |
+| [Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)](https://redpenjobs.com/job/architecture-landscape-interior-trade-show-design-must-own-macbo-9mdkrv/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
+| [Hardware Design (Mechanical CAD, CAE, BIM & PCB) (Must own MacBook)](https://redpenjobs.com/job/hardware-design-mechanical-cad-cae-bim-pcb-must-own-macbook-haqqm3/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
+| [Software Engineering (Brownfield Repos, CI/CD, Cloud & Infra) (Must own MacBook)](https://redpenjobs.com/job/software-engineering-brownfield-repos-ci-cd-cloud-infra-must-own-dfeznw/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
+| [Legal & Compliance (Must own MacBook)](https://redpenjobs.com/job/legal-compliance-must-own-macbook-toakxf/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
+| [Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)](https://redpenjobs.com/job/astrophysics-high-energy-physics-plasma-fluids-must-own-macbook-zayzq4/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
+| [Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)](https://redpenjobs.com/job/quantum-computing-algorithms-error-correction-circuits-control-m-xidjnr/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
+| [Game Dev, NFT/AR/VR & Game Art (Must own MacBook)](https://redpenjobs.com/job/game-dev-nft-ar-vr-game-art-must-own-macbook-41nlgl/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
+| [Cybersecurity & Reverse Engineering (Must own MacBook)](https://redpenjobs.com/job/cybersecurity-reverse-engineering-must-own-macbook-ra0bca/) | $40–140 an hour | Mercor | US, UK, Canada, Australia, NZ & Western Europe |
 
 ## How this list works
 
